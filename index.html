@@ -365,6 +365,9 @@ html[data-view="jobs"] main>section[data-v="jobs"]{display:block}
 html[data-view="certs"] main>section[data-v="certs"]{display:block}
 html[data-view="volunteer"] main>section[data-v="volunteer"]{display:block}
 html[data-view="aid"] main>section[data-v="aid"]{display:block}
+#trends .briefs{margin-top:0}
+#trends .src-block{margin-top:56px;padding-top:32px;border-top:1px solid var(--line)}
+#trends .src-block>h3{margin:0 0 16px}
 nav.main a[aria-current="page"]{opacity:1;color:#7FDCE0}
 
 /* ===== services detail ===== */
@@ -598,6 +601,11 @@ nav.main a[aria-current="page"]::after{display:none}
   <section class="block trends" id="trends" data-v="trends">
     <div class="wrap">
       <h2><span lang="ko">국제 스포츠 동향</span><span lang="en">Global sport news</span></h2>
+      <div class="briefs">
+        <h3><span lang="ko">스포츠커넥트 브리프</span><span lang="en">Sports Connect brief</span></h3>
+        <div id="brief-list"></div>
+        <div class="src-block">
+        <h3><span lang="ko">공식 소식 바로가기</span><span lang="en">Official news sources</span></h3>
       <div class="filters" role="group" aria-label="Filter">
         <button type="button" data-filter="all" aria-pressed="true"><span lang="ko">전체</span><span lang="en">All</span></button>
         <button type="button" data-filter="olympic" aria-pressed="false"><span lang="ko">올림픽 무브먼트</span><span lang="en">Olympic Movement</span></button>
@@ -606,10 +614,8 @@ nav.main a[aria-current="page"]::after{display:none}
         <button type="button" data-filter="education" aria-pressed="false"><span lang="ko">교육</span><span lang="en">Education</span></button>
       </div>
       <ul class="sources" id="sources"></ul>
-      <div class="briefs">
-        <h3><span lang="ko">스포츠커넥트 브리프</span><span lang="en">Sports Connect brief</span></h3>
-        <div id="brief-list"></div>
       </div>
+    </div>
     </div>
   </section>
 
